@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/hira",
+      "destination": "https://hira-rust.vercel.app/hira"
+    },
+    {
+      "source": "/hira/:path*",
+      "destination": "https://hira-rust.vercel.app/hira/:path*"
+    }
+  ]
+}
